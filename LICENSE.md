@@ -24,8 +24,7 @@ This is an agreement between LunarWerx LLC, a Missouri limited liability company
 
 3. Your discs
    Copying a disc can need the permission of whoever holds the rights to it, and the law differs from country to country.
-   You are responsible for having the right to copy what you copy. The Software does not contain anything that removes copy
-   protection.
+   You are responsible for having the right to copy what you copy.
 
 4. Your files
    We claim no rights in what you copy. Old and damaged discs can fail while they are read, and a copy can have faults that

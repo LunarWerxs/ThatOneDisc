@@ -17,7 +17,7 @@ The setup installs `t1d` next to the program. Tick **Let me type t1d in a termin
 | `t1d wanted` | Shows that list |
 | `t1d name "2026-12-27.iso" "Wedding 2006"` | Gives an ISO copy its real name |
 | `t1d assemble "C:\Copies\My audiobook"` | Joins the discs of an audiobook into one file. Needs ffmpeg |
-| `t1d mkv "C:\Copies\Wedding.iso" --titles all` | Makes MKV files from an unprotected DVD or Blu-ray image, folder or DVD drive |
+| `t1d mkv "C:\Copies\Wedding.iso" --titles all` | Makes MKV files from a DVD or Blu-ray image, folder or DVD drive |
 | `t1d verify-cd "C:\Copies\My CD" --online` | Compares a CD copy with what others read from the same CD (AccurateRip). A copy can be fine and still not match, because drives start a few samples early or late. `--ctdb` asks the CUETools database |
 | `t1d lookup "C:\Copies\My CD" --kind cd` | Finds artist, title and tracks |
 | `t1d tag "C:\Copies\My CD" --artist "Name" --album "Title" --apply` | Writes tags into the FLAC files. Without `--apply` nothing is changed yet |
@@ -68,7 +68,7 @@ Some tools change things: they open a tray, start a copy or write tags. The tool
 | --- | --- | --- |
 | [ffmpeg](https://ffmpeg.org/) | Joining the CDs of an audiobook into one `.m4a` with chapters, recordings from Archive.org, and making films smaller | You keep one FLAC file for each track, and films as big as they are |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Listening to a disc to find out which book it is | An unknown disc gets the date as its name |
-| [MakeMKV](https://www.makemkv.com/) | Copy-protected DVDs, which ThatOneDisc does not copy | It says that the disc is protected, and stops |
+| [MakeMKV](https://www.makemkv.com/) | Protected DVDs | It stops at a protected DVD |
 
 ThatOneDisc looks for ffmpeg and Whisper in `%LOCALAPPDATA%\ThatOneDisc\tools` and in your `PATH`.
 
