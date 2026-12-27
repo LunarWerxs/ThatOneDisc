@@ -1,0 +1,23 @@
+name: A disc or drive that gives trouble
+description: It stops, does not see the disc, or the copy is not right.
+title: "[Disc] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What kind of disc it is (audio CD, DVD, data disc), and what the small window said.
+      placeholder: An audio CD with a scratch. It says "At most 12 min more" for an hour.
+    validations:
+      required: true
+  - type: input
+    id: drive
+    attributes:
+      label: Which drive?
+      description: The name in Device Manager under DVD/CD-ROM drives, and whether it is built in or on USB.
+  - type: input
+    id: version
+    attributes:
+      label: Version of ThatOneDisc
+      placeholder: 0.2.2
