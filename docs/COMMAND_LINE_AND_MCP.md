@@ -18,7 +18,7 @@ The setup installs `t1d` next to the program. Tick **Let me type t1d in a termin
 | `t1d name "2026-12-27.iso" "Wedding 2006"` | Gives an ISO copy its real name |
 | `t1d assemble "C:\Copies\My audiobook"` | Joins the discs of an audiobook into one file. Needs ffmpeg |
 | `t1d mkv "C:\Copies\Wedding.iso" --titles all` | Makes MKV files from an unprotected DVD or Blu-ray image, folder or DVD drive |
-| `t1d verify-cd "C:\Copies\My CD" --online` | Compares a CD copy with what others read from the same CD (AccurateRip). `--ctdb` asks the CUETools database |
+| `t1d verify-cd "C:\Copies\My CD" --online` | Compares a CD copy with what others read from the same CD (AccurateRip). A copy can be fine and still not match, because drives start a few samples early or late. `--ctdb` asks the CUETools database |
 | `t1d lookup "C:\Copies\My CD" --kind cd` | Finds artist, title and tracks |
 | `t1d tag "C:\Copies\My CD" --artist "Name" --album "Title" --apply` | Writes tags into the FLAC files. Without `--apply` nothing is changed yet |
 | `t1d iso list "C:\Copies\Photos.iso"` | What is in an image. Also `extract`, `create`, `convert`, `mount`, `unmount`, `verify`, `split` and `join` |

@@ -17,7 +17,7 @@ Free, at home and at work, for Windows 10 and 11. There is also [one single file
 - **Tells you where to wipe.** How far in from the outer edge, in inches, whether it is one mark or a whole ring, and how long the mark is.
 - **Goes on where it stopped.** Take a disc out at any time. Clean it, put it back, and only what was missing is read again.
 - **Keeps trying.** It reads damaged spots over and over, and puts a good copy together from several imperfect reads.
-- **Checks its own work.** The joins are compared with the disc, and wrong bits are put right.
+- **Checks its own work.** The joins are compared with the disc, and wrong sound it finds there is put right.
 - **Copies CDs, DVDs and data discs.** Audio CDs become FLAC files, DVDs and data discs an exact ISO image.
 - **Makes MKV files** from unprotected DVDs, and from Blu-ray images and folders, without losing quality.
 - **Joins an audiobook into one file** with chapters, once all its CDs are in. This needs ffmpeg.
@@ -64,6 +64,15 @@ It says so and names the next thing to try: rubbing alcohol, then plastic polish
 </details>
 
 <details>
+<summary><b>How sure is it that a copy is good?</b></summary>
+
+It counts a spot as damaged as long as it is not sure, and says so. It finds the kinds of wrong sound we know of, which may not be all. Some drives cannot report errors at all. Then it says that nobody can tell, and that drive is no use for saving a damaged CD.
+
+The tracks of an audio CD can sit a few samples off from a copy made by Exact Audio Copy.
+
+</details>
+
+<details>
 <summary><b>Does it name my music CDs?</b></summary>
 
 If the CD carries its own titles, it uses them. Many do not. Then you look the CD up yourself, in the window or with `t1d lookup`. For a shelf of clean music CDs, dBpoweramp or Exact Audio Copy are handier.
@@ -80,7 +89,7 @@ It makes MKV files from unprotected Blu-ray images and folders. It has not been 
 <details>
 <summary><b>Which systems will it run on?</b></summary>
 
-Windows 10 and 11, 64-bit. There is no version for Windows on Arm yet. Any CD or DVD drive that Windows sees should do, built in or on USB.
+Windows 10 and 11, 64-bit. There is no version for Windows on Arm yet. It is made for any CD or DVD drive that Windows sees. So far it has been tested with two USB drives, an LG and an HP, so [tell us how yours does](https://github.com/LunarWerxs/ThatOneDisc/issues).
 
 </details>
 

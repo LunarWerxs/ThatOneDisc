@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.4, 27 December 2026
+
+- Fixed: with a drive that cannot report errors, a copy was called clean although nobody could know. It now says that this drive cannot tell whether anything is damaged.
+
 ## 0.2.3, 27 December 2026
 
 - Fixed: a scratched CD could be called clean while small stretches of wrong sound were left. It now finds these in more patterns, loud or quiet, and counts a spot as damaged as long as it cannot be sure.
