@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.3, 27 December 2026
+
+- Fixed: a scratched CD could be called clean while small stretches of wrong sound were left. It now finds these in more patterns, loud or quiet, and counts a spot as damaged as long as it cannot be sure.
+- "Try again" on a copy that was finished looks more closely than the first time.
+- Fixed: a new version could not install itself.
+
 ## 0.2.2, 27 December 2026
 
 The first public version.
