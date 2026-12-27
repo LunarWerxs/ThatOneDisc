@@ -22,6 +22,12 @@ The setup installs `t1d` next to the program. Tick **Let me type t1d in a termin
 | `t1d lookup "C:\Copies\My CD" --kind cd` | Finds artist, title and tracks |
 | `t1d tag "C:\Copies\My CD" --artist "Name" --album "Title" --apply` | Writes tags into the FLAC files. Without `--apply` nothing is changed yet |
 | `t1d iso list "C:\Copies\Photos.iso"` | What is in an image. Also `extract`, `create`, `convert`, `mount`, `unmount`, `verify`, `split` and `join` |
+| `t1d iso convert old.cue --out new.iso` | Turns BIN/CUE, NRG, MDF or IMG into an ISO |
+| `t1d burn data D "C:\Photos"` | Burns a folder. Also `iso`, `audio` and `erase`. `t1d burn drives` lists your burners |
+| `t1d shrink run "C:\Copies\Wedding.iso" --target dvd5 --format mp4` | Makes a film fit on a DVD, a Blu-ray or in a number of MB. Needs ffmpeg |
+| `t1d speed benchmark D` | How fast this drive reads, from start to end. `scan` looks for weak spots, `info` says what the disc is |
+| `t1d dat-verify game.iso redump.dat` | Checks an image against a Redump, No-Intro or TOSEC list |
+| `t1d archive <link> --out "C:\Books"` | Makes one audiobook from a recording on Archive.org. Needs ffmpeg |
 | `t1d stats` | How fast your drives have been, and how often they slowed down |
 
 `t1d --help` shows every command. Most of them take `--json`, for scripts.
@@ -60,7 +66,7 @@ Some tools change things: they open a tray, start a copy or write tags. The tool
 
 | Program | What for | Without it |
 | --- | --- | --- |
-| [ffmpeg](https://ffmpeg.org/) | Joining the CDs of an audiobook into one `.m4a` with chapters | You keep one FLAC file for each track |
+| [ffmpeg](https://ffmpeg.org/) | Joining the CDs of an audiobook into one `.m4a` with chapters, recordings from Archive.org, and making films smaller | You keep one FLAC file for each track, and films as big as they are |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Listening to a disc to find out which book it is | An unknown disc gets the date as its name |
 | [MakeMKV](https://www.makemkv.com/) | Copy-protected DVDs, which ThatOneDisc does not copy | It says that the disc is protected, and stops |
 

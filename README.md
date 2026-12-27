@@ -1,28 +1,41 @@
-<a href="https://thatonedisc.lunarwerx.com"><img src="assets/readme.webp" alt="ThatOneDisc: save that one disc" width="100%"></a>
+<a href="https://thatonedisc.lunarwerx.com"><img src="assets/readme.webp" alt="ThatOneDisc: save it, rip it, shrink it, burn it" width="100%"></a>
 
 # ThatOneDisc
 
-Copies scratched CDs and DVDs on Windows. When a disc gets stuck, it shows you exactly where to wipe.
+Everything you do with discs, in one free program for Windows. It copies CDs, DVDs and data discs, turns films into MKV and a pile of CDs into one audiobook, shrinks, converts, burns and tests. And it rescues scratched discs: when one gets stuck, it shows you exactly where to wipe. Written in Rust.
 
 **[Download for Windows](https://github.com/LunarWerxs/ThatOneDisc/releases/latest/download/ThatOneDisc-Setup.exe)** · [Wipe a disc in your browser](https://thatonedisc.lunarwerx.com/#try)
 
 Free, at home and at work, for Windows 10 and 11. There is also [one single file](https://github.com/LunarWerxs/ThatOneDisc/releases/latest/download/ThatOneDisc.exe) that runs without installing. To hear about new versions, choose **Watch › Custom › Releases** at the top of this page.
 
-[What it does](#what-it-does) · [Protected discs](#copy-protected-discs) · [Command line and AI tools](docs/COMMAND_LINE_AND_MCP.md) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/PsWpeNUzhk)
+[All 49 features](#everything-it-does) · [Scratched discs](#the-place-to-wipe) · [Protected discs](#copy-protected-discs) · [Command line and AI tools](docs/COMMAND_LINE_AND_MCP.md) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/PsWpeNUzhk)
 
 <img src="assets/screenshots/live.webp" alt="The ThatOneDisc window: a CD in the drive with 179 of 240 damaged spots recovered, and two other discs with the place to wipe drawn on them" width="100%">
 
-## What it does
+## What goes in, and what comes out
 
-- **Tells you where to wipe.** How far in from the outer edge, in inches, whether it is one mark or a whole ring, and how long the mark is.
-- **Goes on where it stopped.** Take a disc out at any time. Clean it, put it back, and only what was missing is read again.
-- **Keeps trying.** It reads damaged spots over and over, and puts a good copy together from several imperfect reads.
-- **Checks its own work.** The joins are compared with the disc, and wrong sound it finds there is put right.
-- **Copies CDs, DVDs and data discs.** Audio CDs become FLAC files, DVDs and data discs an exact ISO image.
-- **Makes MKV files** from unprotected DVDs, and from Blu-ray images and folders, without losing quality.
-- **Joins an audiobook into one file** with chapters, once all its CDs are in. This needs ffmpeg.
-- **Keeps the list.** Every set with its discs as squares: copied, wants a wipe, or missing.
-- **Works with AI assistants and scripts** through a built-in MCP server, a local web API and the `t1d` command.
+| You have | You get |
+| --- | --- |
+| A music CD | FLAC files, with names, tags and cover once you look the CD up |
+| An audiobook on 7 CDs | One `.m4a` with chapters |
+| A home DVD | An `.mkv` without losing quality, or the whole disc as an `.iso` |
+| A Blu-ray folder or image | An `.mkv`, with HDR10 if the film has it |
+| A film that is too big | A smaller `.mkv` or `.mp4`, for a DVD, a Blu-ray or a size you pick |
+| `.bin/.cue`, `.nrg`, `.mdf`, `.img` | An `.iso` that everything opens |
+| A folder on your PC | An `.iso`, or a burned disc |
+| FLAC, MP3, M4A or WAV files | A music CD for the car |
+| A link to a recording on Archive.org | One audiobook with chapters |
+| A drive or disc you do not trust | Its speed from start to end, and a map of the weak spots |
+
+## Everything it does
+
+<table>
+<tr><td valign="top" width="33%"><h4>Scratched discs</h4><ul><li>Shows where to wipe, in inches from the edge</li><li>Reads bad spots again and again, at other speeds</li><li>Builds one good copy from several bad reads</li><li>Checks the joins against the disc</li><li>Mends sound with repair data from the CUETools database</li><li>Goes on where it stopped, days later too</li><li>Saves a second copy with the gaps smoothed over</li></ul></td><td valign="top" width="33%"><h4>Music CDs</h4><ul><li>Exact copies as FLAC</li><li>Names from the CD itself, MusicBrainz or GnuDB</li><li>Covers and tags, written into the files</li><li>The same loudness for every album (ReplayGain)</li><li>Compares your copy with other people’s: AccurateRip and CUETools</li></ul></td><td valign="top" width="33%"><h4>Audiobooks</h4><ul><li>All the CDs in one file, with chapters (ffmpeg)</li><li>Titles and covers from Open Library</li><li>Listens to a disc to find out which book it is (Whisper)</li><li>Recordings from Archive.org, by their link (ffmpeg)</li></ul></td></tr>
+<tr><td valign="top" width="33%"><h4>Films</h4><ul><li>DVD to MKV, without losing quality</li><li>Blu-ray folders and images to MKV</li><li>Keeps chapters, subtitles and every sound track</li><li>Knows a film from a row of episodes</li><li>Names that Plex understands</li><li>Shrinks to a DVD, a Blu-ray, or a size you pick (ffmpeg)</li><li>As MKV, as MP4, or in an image to burn (ffmpeg)</li></ul></td><td valign="top" width="33%"><h4>Disc images</h4><ul><li>A whole disc as one ISO</li><li>An ISO from any folder, also one a PC starts from</li><li>Look inside, and take files out</li><li>Turns BIN/CUE, NRG, MDF and IMG into ISO</li><li>Opens one as a drive in Windows</li><li>Cuts one into parts, and joins them again</li><li>Checks it against Redump, No-Intro and TOSEC lists</li></ul></td><td valign="top" width="33%"><h4>Burning</h4><ul><li>An image, a folder, or a music CD</li><li>A dry run first, if you like</li><li>Reads the disc back afterwards and compares</li><li>Empties a disc you can use again</li></ul></td></tr>
+<tr><td valign="top" width="33%"><h4>Drives</h4><ul><li>Speed, from the first inch to the last</li><li>How fast it finds a place</li><li>A map of weak spots on a disc</li><li>Which of your drives reads best</li><li>Several drives at the same time</li></ul></td><td valign="top" width="33%"><h4>Your collection</h4><ul><li>Which discs of a set are still missing</li><li>Which ones want a wipe</li><li>Knows a disc you have copied before</li><li>Paste a list of what you still want</li></ul></td><td valign="top" width="33%"><h4>By itself</h4><ul><li>Starts when you put a disc in, opens the tray when done</li><li>A small window that stays out of the way</li><li>More than 30 tools for AI assistants</li><li>A command for scripts: t1d</li><li>Installed, or as one single file</li><li>Updates itself</li></ul></td></tr>
+</table>
+
+Where it says ffmpeg or Whisper, it uses [that free program](docs/COMMAND_LINE_AND_MCP.md#other-programs-it-can-use) for this. Burning is new and not yet tried with a real burner, so take a cheap disc first and [tell us how it went](https://github.com/LunarWerxs/ThatOneDisc/issues).
 
 ### The place to wipe
 
@@ -52,7 +65,7 @@ Copy only what you have the right to copy. That depends on the disc and on where
 <details>
 <summary><b>Does it need other programs?</b></summary>
 
-Not for copying. Two extras do need one: **ffmpeg** joins the CDs of an audiobook into one file, and **Whisper** listens to a disc to find out which book it is. ThatOneDisc does not fetch them for you. [Where to put them](docs/COMMAND_LINE_AND_MCP.md#other-programs-it-can-use)
+Not for copying, MKV files, disc images, burning or testing. Two extras do need one: **ffmpeg** joins the CDs of an audiobook into one file and makes films smaller, and **Whisper** listens to a disc to find out which book it is. ThatOneDisc does not fetch them for you. [Where to put them](docs/COMMAND_LINE_AND_MCP.md#other-programs-it-can-use)
 
 </details>
 
@@ -82,7 +95,7 @@ If the CD carries its own titles, it uses them. Many do not. Then you look the C
 <details>
 <summary><b>Does it copy Blu-rays?</b></summary>
 
-It makes MKV files from unprotected Blu-ray images and folders. It has not been tested with a Blu-ray in a real drive yet, so do not count on that.
+It makes MKV files from unprotected Blu-ray images and folders. HDR10 stays in. A Dolby Vision film keeps its HDR10 picture, and a 3D film becomes a flat one. It has not been tested with a Blu-ray in a real drive yet, so do not count on that.
 
 </details>
 
@@ -117,7 +130,7 @@ To `%LOCALAPPDATA%\ThatOneDisc\rips`, until you choose another folder in **Setti
 <details>
 <summary><b>What does it send over the internet?</b></summary>
 
-No statistics about you. It asks GitHub once a day for a new version, and a book catalog for titles. When a scratched CD cannot be read well in any other way, it asks a public database of CD checksums and sends only where the tracks start. If you make the free account, it signs you in.
+No statistics about you. It asks GitHub once a day for a new version, a book catalog for titles, and music and film catalogs when you look something up. When a scratched CD cannot be read well in any other way, it asks a public database of CD checksums and sends only where the tracks start. If you make the free account, it signs you in.
 
 </details>
 

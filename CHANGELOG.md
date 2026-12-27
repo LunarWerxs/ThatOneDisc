@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.2.5, 27 December 2026
+
+This version repairs things that did not work in 0.2.4, although we said they did. If you made an MKV with an older version, make it again.
+
+- Fixed: MKV files made from DVDs and Blu-ray folders were broken. Pictures, sound, subtitles, chapters and times are now checked against the disc, bit for bit, for DVD and for Blu-ray with H.264, MPEG-2, HEVC and VC-1.
+- Sound tracks and subtitles keep the order they have on the disc. HDR10 is kept. A Dolby Vision film keeps its HDR10 picture, a 3D film becomes a flat one.
+- Fixed: "check after burning" always said yes. It now reads the disc again and compares it.
+- Fixed: burning an audio CD was always refused. Songs with another sample rate are converted, so they no longer play too fast or too slow.
+- Fixed: shrinking a film to MP4 gave an MKV, and shrinking could fail on a DVD.
+- Disc images can hold files of more than 4 GB, and making one no longer needs as much memory as the image is big.
+- Two long file names that start alike no longer get in each other's way in a disc image.
+- Clear sentences instead of raw error text when a drive cannot burn.
+
 ## 0.2.4, 27 December 2026
 
 - Fixed: with a drive that cannot report errors, a copy was called clean although nobody could know. It now says that this drive cannot tell whether anything is damaged.
