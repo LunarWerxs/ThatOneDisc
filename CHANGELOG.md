@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.6, 27 December 2026
+
+- Fixed: with a big audiobook library, a CD that it could not name never started copying. A copy now starts within seconds, and the name comes while it runs.
+- A disc that never says what it is gets its name from its track lengths and from the discs before and after it in the set.
+- Fixed: after a screen went off and on, the small window could be three times its size and stay that way. It now goes back by itself.
+- The folder of a disc without a name carries the time on your own clock.
+
 ## 0.2.5, 27 December 2026
 
 This version repairs things that did not work in 0.2.4, although we said they did. If you made an MKV with an older version, make it again.
