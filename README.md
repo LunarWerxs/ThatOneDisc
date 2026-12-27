@@ -30,9 +30,9 @@ Free, at home and at work, for Windows 10 and 11. Also as [one single file](http
 ## Everything it does
 
 <table>
-<tr><td valign="top" width="33%"><h4>Scratched discs</h4><ul><li>Shows where to wipe</li><li>Reads bad spots again and again</li><li>Builds one good copy from bad reads</li><li>Checks every join</li><li>Mends sound with CUETools data</li><li>Goes on where it stopped</li><li>Smooths over gaps in a second copy</li></ul></td><td valign="top" width="33%"><h4>Music CDs</h4><ul><li>Exact FLAC copies</li><li>Names from the CD, MusicBrainz or GnuDB</li><li>Covers and tags</li><li>Even loudness (ReplayGain)</li><li>Compares with AccurateRip and CUETools</li></ul></td><td valign="top" width="33%"><h4>Audiobooks</h4><ul><li>Many CDs, one file with chapters (ffmpeg)</li><li>Titles and covers from Open Library</li><li>Recognizes a book by listening (Whisper)</li><li>Recordings from Archive.org (ffmpeg)</li></ul></td></tr>
-<tr><td valign="top" width="33%"><h4>Films</h4><ul><li>DVD to MKV, no quality lost</li><li>Blu-ray folders and images to MKV</li><li>Keeps chapters, subtitles, all sound</li><li>Tells films from episodes</li><li>Names for Plex</li><li>Shrinks to the size you pick (ffmpeg)</li><li>MKV, MP4 or an image to burn (ffmpeg)</li></ul></td><td valign="top" width="33%"><h4>Disc images</h4><ul><li>Any disc as one ISO</li><li>A folder as ISO, also one a PC starts from</li><li>Take files out</li><li>Turns BIN/CUE, NRG, MDF, IMG into ISO</li><li>Opens as a drive in Windows</li><li>Cuts into parts, joins again</li><li>Checks Redump, No-Intro and TOSEC lists</li></ul></td><td valign="top" width="33%"><h4>Burning</h4><ul><li>Images, folders, music CDs</li><li>Dry run first</li><li>Compares afterwards</li><li>Empties rewritable discs</li></ul></td></tr>
-<tr><td valign="top" width="33%"><h4>Drives</h4><ul><li>Speed from start to end</li><li>Seek time</li><li>A map of weak spots</li><li>Finds your best drive</li><li>Several drives at once</li></ul></td><td valign="top" width="33%"><h4>Your collection</h4><ul><li>Shows missing discs</li><li>Shows discs that need a wipe</li><li>Knows what you copied before</li><li>Paste a wish list</li></ul></td><td valign="top" width="33%"><h4>By itself</h4><ul><li>Starts when a disc goes in</li><li>A small window in the corner</li><li>30+ tools for AI assistants</li><li>A command for scripts: t1d</li><li>Setup or single file</li><li>Updates itself</li></ul></td></tr>
+<tr><td valign="top" width="33%"><h4>Scratched discs</h4>Gets back what a scratched disc still holds.<ul><li>Shows you where to wipe</li><li>Retries bad spots, again and again</li><li>Joins bad reads into one good copy</li><li>Checks that the pieces fit</li><li>Repairs sound from an online database</li><li>Picks up where it stopped</li><li>Can smooth over gaps that are left</li></ul></td><td valign="top" width="33%"><h4>Music CDs</h4>Exact files, with names and covers.<ul><li>Exact copies as FLAC</li><li>Finds album and track names</li><li>Adds covers and tags</li><li>Same loudness on every album</li><li>Compares with other people’s copies</li></ul></td><td valign="top" width="33%"><h4>Audiobooks</h4>A pile of CDs becomes one file.<ul><li>All CDs in one file, with chapters (ffmpeg)</li><li>Finds the title and cover</li><li>Recognizes the book by listening (Whisper)</li><li>Free recordings from Archive.org (ffmpeg)</li></ul></td></tr>
+<tr><td valign="top" width="33%"><h4>Films</h4>The film from your disc, at full quality.<ul><li>DVD to MKV</li><li>Blu-ray folders and images to MKV</li><li>Keeps chapters, subtitles and sound tracks</li><li>Tells films from episodes</li><li>Names files for Plex</li><li>Makes a film smaller (ffmpeg)</li><li>Saves as MKV, MP4 or a disc image (ffmpeg)</li></ul></td><td valign="top" width="33%"><h4>Disc images</h4>A whole disc as one file.<ul><li>A disc to ISO</li><li>A folder to ISO, bootable too</li><li>Takes files out</li><li>Converts BIN, NRG, MDF and IMG</li><li>Opens as a drive in Windows</li><li>Splits and joins</li><li>Checks Redump, No-Intro and TOSEC lists</li></ul></td><td valign="top" width="33%"><h4>Burning</h4>Puts it back on a disc.<ul><li>Images, folders and music CDs</li><li>Test run first</li><li>Checks the burned disc</li><li>Erases rewritable discs</li></ul></td></tr>
+<tr><td valign="top" width="33%"><h4>Drive tests</h4>Is it the disc, or the drive?<ul><li>Reading speed</li><li>Seek speed</li><li>Map of weak spots</li><li>Finds your best drive</li><li>Several drives at once</li></ul></td><td valign="top" width="33%"><h4>Your collection</h4>Knows what you have, and what is missing.<ul><li>Shows missing discs</li><li>Shows discs to clean</li><li>Knows what you already copied</li><li>Keeps your wish list</li></ul></td><td valign="top" width="33%"><h4>Automatic</h4>Put a disc in. It does the rest.<ul><li>Starts when a disc goes in</li><li>Small window in the corner</li><li>AI assistants can run it</li><li>Works in scripts</li><li>Runs without installing</li><li>Updates itself</li></ul></td></tr>
 </table>
 
 (ffmpeg) and (Whisper) mean that it uses [that free program](docs/COMMAND_LINE_AND_MCP.md#other-programs-it-can-use). Burning is new and untested on a real burner: try a cheap disc first.
@@ -52,68 +52,17 @@ Free, at home and at work, for Windows 10 and 11. Also as [one single file](http
 
 ## Questions
 
-<details>
-<summary><b>Which PCs and drives?</b></summary>
+**Which PCs?** Windows 10 and 11, 64-bit.
 
-Windows 10 or 11, 64-bit, and any CD or DVD drive. Tested so far with an LG and an HP on USB. [Tell us how yours does](https://github.com/LunarWerxs/ThatOneDisc/issues).
+**Real Blu-ray drives?** Not tested yet. Folders and images work.
 
-</details>
+**Protected DVDs?** Through [MakeMKV](https://www.makemkv.com/), if you have it.
 
-<details>
-<summary><b>Does it need other programs?</b></summary>
+**Windows warns me?** It is new. Choose More info, then Run anyway.
 
-Only for extras: ffmpeg for one-file audiobooks and smaller films, Whisper to recognize a book, MakeMKV for protected DVDs. [Where to put them](docs/COMMAND_LINE_AND_MCP.md#other-programs-it-can-use)
+**Where are my copies?** In `%LOCALAPPDATA%\ThatOneDisc\rips`, or the folder you pick in **Settings**.
 
-</details>
-
-<details>
-<summary><b>Does it do Blu-rays?</b></summary>
-
-Folders and images, yes. A real Blu-ray drive is untested. HDR10 stays, Dolby Vision becomes HDR10, and 3D becomes flat.
-
-</details>
-
-<details>
-<summary><b>What if wiping does not help?</b></summary>
-
-Rubbing alcohol, then plastic polish on that one spot. Everything already read stays saved.
-
-</details>
-
-<details>
-<summary><b>How sure is it that a copy is good?</b></summary>
-
-A spot counts as damaged until it is sure. Some drives cannot report errors, and then it says so. Tracks can sit a few samples off from a copy made by Exact Audio Copy.
-
-</details>
-
-<details>
-<summary><b>Why does Windows warn me?</b></summary>
-
-It does that with new programs. Choose **More info**, then **Run anyway**. It is signed by LUNARWERX LLC.
-
-</details>
-
-<details>
-<summary><b>Where do my copies go?</b></summary>
-
-To `%LOCALAPPDATA%\ThatOneDisc\rips`, or the folder you pick in **Settings**. A folder called `data` beside the single file keeps everything there.
-
-</details>
-
-<details>
-<summary><b>What does it cost?</b></summary>
-
-Nothing. After 30 days it asks once for a free account.
-
-</details>
-
-<details>
-<summary><b>What does it send?</b></summary>
-
-No statistics. It asks for updates and disc names, and sends track positions to look up repair data for a badly scratched CD.
-
-</details>
+**An account?** Free, and it asks once after 30 days.
 
 ## Ideas and trouble
 
