@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.0, 30 December 2026
+
+- New: **When a disc is copied**, on the Live page. The program can go on by itself: make an MKV of a film, make small copies of a music CD for your phone, keep a checked second copy on another drive, and keep a list of every disc with checksums for a spreadsheet.
+- These four are the first paid parts, after a free trial. **Plus** ($2 a month or $20 a year) has the first three, **Work** ($5 a month or $50 a year for each PC) has all of them. Everything you had before stays free at home.
+- The license is now like the one of our other programs: free for yourself, and a Work plan for any use at work, which you can try for 30 days.
+- **About section in Settings.** Added LunarWerx branding and company links (GitHub, Privacy, and Terms) in Settings.
+- **Anonymous usage check-ins.** Added privacy-safe, cookieless `app_open` check-ins and daily feature counts using ThatOneDisc's own key (disabled in debug builds, source checkouts, `DO_NOT_TRACK=1`, or `T1D_NO_PING=1`; no disc contents, paths, or personal data are sent).
+- **Faster, more accurate ripping & verification:** streaming FLAC encoding with AccurateRip and CTDB verification, AccurateRip offset calibration, ECMA-130 EDC-32 checks, drive cache probing, extended CUE/rip-log/M3U support, and pure-Rust FDK-AAC phone copies with ThatOneTag handoff.
+
 ## 0.2.6, 27 December 2026
 
 - Fixed: with a big audiobook library, a CD that it could not name never started copying. A copy now starts within seconds, and the name comes while it runs.
