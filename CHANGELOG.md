@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.1, 1 January 2027
+
+- Buying a plan and typing in a license key work again. Please update: older versions can no longer buy.
+- Fixed: two recorder discs of the same size (BD-RE, DVD-RAM, some DVD-RW) could be taken for the same disc and share one library entry.
+- Fixed: many small scratches could end a copy that was almost complete.
+- Fixed: large stream files of home-made Blu-rays were called damaged.
+- A disc swapped in the middle of a copy is noticed, and a damaged library file can no longer hang the program.
+- A CD with a data track now says that only its sound is saved.
+- CD titles in Japanese are read, and more music CDs are recognised by name.
+
 ## 0.3.0, 30 December 2026
 
 - New: **When a disc is copied**, on the Live page. The program can go on by itself: make an MKV of a film, make small copies of a music CD for your phone, keep a checked second copy on another drive, and keep a list of every disc with checksums for a spreadsheet.
